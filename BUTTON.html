@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button</title>
+    <style>
+        body {
+            background: #171717;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        button {
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 220px;
+            height: 220px;
+            font-size: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 10px 0 darkred;
+        }
+
+        button:active {
+            transform: translateY(8px);
+            box-shadow: none;
+        }
+
+        #surprise {
+            display: none;
+            margin-top: 30px;
+        }
+
+        iframe {
+            max-width: 90%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚨 THE BUTTON 🚨</h1>
+    <p>Whatever you do... don't press it.</p>
+
+    <button onclick="rickroll()">DO NOT PRESS</button>
+
+    <div id="surprise">
+        <h1>🤣 YOU'VE BEEN RICKROLLED!</h1>
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <script>
+        function rickroll() {
+            document.getElementById("surprise").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
